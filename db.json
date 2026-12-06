@@ -1,0 +1,126 @@
+
+{
+    "PIN": "1234",
+    "products": [
+        {
+            "product_id": "P001",
+            "name": "Wireless Keyboard",
+            "category": "Electronics",
+            "purchase_price": 500.0,
+            "selling_price": 750.0,
+            "quantity": 25
+        },
+        {
+            "product_id": "P002",
+            "name": "Wireless Mouse",
+            "category": "Electronics",
+            "purchase_price": 250.0,
+            "selling_price": 450.0,
+            "quantity": 40
+        },
+        {
+            "product_id": "P003",
+            "name": "HP Monitor 24 Inch",
+            "category": "Electronics",
+            "purchase_price": 6500.0,
+            "selling_price": 8500.0,
+            "quantity": 10
+        },
+        {
+            "product_id": "P004",
+            "name": "USB Flash Drive 64GB",
+            "category": "Storage",
+            "purchase_price": 400.0,
+            "selling_price": 600.0,
+            "quantity": 50
+        },
+        {
+            "product_id": "P005",
+            "name": "Samsung SSD 500GB",
+            "category": "Storage",
+            "purchase_price": 2200.0,
+            "selling_price": 3000.0,
+            "quantity": 15
+        },
+        {
+            "product_id": "P006",
+            "name": "USB Type C Cable",
+            "category": "Accessories",
+            "purchase_price": 100.0,
+            "selling_price": 180.0,
+            "quantity": 60
+        },
+        {
+            "product_id": "P007",
+            "name": "Laptop Stand",
+            "category": "Accessories",
+            "purchase_price": 350.0,
+            "selling_price": 550.0,
+            "quantity": 20
+        },
+        {
+            "product_id": "P008",
+            "name": "Logitech Webcam",
+            "category": "Electronics",
+            "purchase_price": 1800.0,
+            "selling_price": 2500.0,
+            "quantity": 12
+        },
+        {
+            "product_id": "P009",
+            "name": "Bluetooth Speaker",
+            "category": "Audio",
+            "purchase_price": 900.0,
+            "selling_price": 1400.0,
+            "quantity": 18
+        },
+        {
+            "product_id": "P010",
+            "name": "Headphones",
+            "category": "Audio",
+            "purchase_price": 700.0,
+            "selling_price": 1100.0,
+            "quantity": 30
+        },
+        {
+            "product_id": "P011",
+            "name": "HDMI Cable",
+            "category": "Accessories",
+            "purchase_price": 150.0,
+            "selling_price": 250.0,
+            "quantity": 45
+        },
+        {
+            "product_id": "P012",
+            "name": "Mechanical Keyboard",
+            "category": "Electronics",
+            "purchase_price": 1800.0,
+            "selling_price": 2500.0,
+            "quantity": 8
+        },
+        {
+            "product_id": "P013",
+            "name": "Laptop Charger",
+            "category": "Accessories",
+            "purchase_price": 800.0,
+            "selling_price": 1200.0,
+            "quantity": 5
+        },
+        {
+            "product_id": "P014",
+            "name": "Power Bank 20000mAh",
+            "category": "Accessories",
+            "purchase_price": 1100.0,
+            "selling_price": 1600.0,
+            "quantity": 3
+        },
+        {
+            "product_id": "P015",
+            "name": "Wireless Earbuds",
+            "category": "Audio",
+            "purchase_price": 1200.0,
+            "selling_price": 1800.0,
+            "quantity": 0
+        }
+    ]
+}
